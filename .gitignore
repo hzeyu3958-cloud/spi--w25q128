@@ -1,0 +1,39 @@
+# Keil MDK files
+*.uvguix.*
+*.bak
+*.ddk
+*.edk
+*.lst
+*.lnp
+*.mpf
+*.mpj
+*.obj
+*.omf
+*.plg
+*.rpt
+*.tmp
+*.__i
+*._ia
+*.crf
+*.d
+*.o
+*.axf
+*.tra
+*.dep
+*.iex
+*.hex
+*.map
+*.scvd
+
+# Build output
+Output/*.bin
+Output/*.elf
+Output/*.map
+
+# Debug files
+DebugConfig/
+RTE/
+
+# OS files
+.DS_Store
+Thumbs.db
